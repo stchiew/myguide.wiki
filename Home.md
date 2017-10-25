@@ -1,4 +1,6 @@
-#Welcome to the myguide wiki!#
+# Welcome to the myguide wiki! #
+Purpose of this repo is to store some quick guides, tips and tricks, and other useful information on using git and github.
+
 ## create a new repository on the command line ##
 git init  
 git add --all  
