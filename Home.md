@@ -9,5 +9,5 @@ git remote add origin https://github.com/stchiew/myguide.git
 git push -u origin master  
 
 ## Pushing edits to GitHub ##
-git commit -am "Committing changes"
+git commit -am "Committing changes"  
 git push
