@@ -11,3 +11,7 @@ git push -u origin master
 ## Pushing edits to GitHub ##
 git commit -am "Committing changes"  
 git push
+
+### Creating branches
+To create a new branch, named develop, type the following:  
+git checkout -b develop  
